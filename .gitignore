@@ -1,0 +1,18 @@
+node_modules
+# Keep environment variables out of version control
+.env
+dist
+
+/generated/prisma
+/src/generated
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

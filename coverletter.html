@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelena Ivezic - Cover Letter</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f4f6f9 0%, #e8ecf3 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        main.cv {
+            max-width: 700px;
+            background: #ffffff;
+            padding: 50px 60px;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.07);
+            line-height: 1.7;
+            color: #2d2d2d;
+            font-size: 16px;
+            border: 1px solid rgba(74, 108, 247, 0.08);
+        }
+
+        /* header with name and contact */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 2px solid #f0f2f5;
+        }
+
+        .name-title h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #1a1a2e;
+            letter-spacing: -0.5px;
+        }
+
+        .name-title .title {
+            font-size: 14px;
+            color: #6b7280;
+            margin-top: 4px;
+        }
+
+        .contact-links {
+            text-align: right;
+        }
+
+        .contact-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            color: #4a6cf7;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 6px 14px;
+            border-radius: 8px;
+            background: #f0f4ff;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .contact-links a:hover {
+            background: #4a6cf7;
+            color: #ffffff;
+        }
+
+        .contact-links a svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        p {
+            margin-bottom: 18px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        .signature {
+            margin-top: 28px;
+            padding-top: 20px;
+            border-top: 2px solid #f0f2f5;
+        }
+
+        .signature p {
+            margin-bottom: 4px;
+        }
+
+        .signature .name {
+            font-weight: 700;
+            font-size: 17px;
+            color: #1a1a2e;
+        }
+
+        .signature .role {
+            font-size: 13px;
+            color: #6b7280;
+        }
+
+        @media (max-width: 600px) {
+            main.cv {
+                padding: 30px 24px;
+                font-size: 15px;
+            }
+
+            .header {
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .contact-links {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="cv">
+        <div class="header">
+            <div class="name-title">
+                <h1>Jelena Ivezic</h1>
+                <div class="title">Full-Stack Developer</div>
+            </div>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/jjivezic" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    linkedin.com/in/jjivezic
+                </a>
+            </div>
+        </div>
+
+        <p>Hi,</p>
+
+        <p>I heard about Solflare from a friend and wanted to reach out because the company and its work caught my interest.</p>
+
+        <p>I'm a Full-Stack Developer with 10 years of experience working with JavaScript, React, Next.js, Node.js, SQL, and NoSQL databases. Throughout my career, I've built and maintained scalable web applications, worked across both frontend and backend development, and collaborated with teams to deliver high-quality products.</p>
+
+        <p>While I may not be applying for a specific role, I'd love to be considered for any opportunities where my experience and skills could be a good fit.</p>
+
+        <p>I've attached my CV and would be happy to discuss any future opportunities.</p>
+
+        <div class="signature">
+            <p>Best regards,</p>
+            <p class="name">Jelena Ivezic</p>
+            <p class="role">Full-Stack Developer</p>
+        </div>
+    </main>
+</body>
+</html>
